@@ -1,0 +1,50 @@
+
+name: bhanu_flutter_kit
+description: "A reusable Flutter developer toolkit with UI components, networking, storage, validators and utilities."
+
+version: 0.1.0
+
+homepage: https://github.com/bhanuwork9977/bhanu_flutter_kit
+repository: https://github.com/bhanuwork9977/bhanu_flutter_kit
+issue_tracker: https://github.com/bhanuwork9977/bhanu_flutter_kit/issues
+
+topics:
+  - flutter
+  - toolkit
+  - utilities
+  - networking
+  - widgets
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.1"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking
+  dio: ^5.11.1
+
+  # Local Storage
+  shared_preferences: ^2.5.5
+  flutter_secure_storage: ^11.2.0
+
+  # Connectivity
+  connectivity_plus: ^7.3.2
+  logger: ^2.8.0
+  intl: ^0.20.3
+  package_info_plus: ^10.2.2
+  device_info_plus: ^13.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Testing
+  mocktail: ^1.0.4
+
+flutter:
+  # Add assets and fonts here when required
